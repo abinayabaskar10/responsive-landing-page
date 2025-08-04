@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Netflix</title>     
+<style>
+   body{
+        margin:0px;
+        padding:0px;    
+    }
+    .main1{
+        width:100vw;
+        height:100vh;
+        position: relative;
+        top: 150;
+    
+    }
+    #im{
+        width:100%;
+        height:100%;
+        filter: brightness(50%);
+    }
+    #imq{
+        width:250px;
+        position:absolute;
+        top:30px;
+        left: 40px;    
+    }
+    .main3{
+        position:absolute;
+        top: 300px;
+        color: azure;
+        text-align: center;
+        left: 30px;
+       right: 30px;
+    }
+    .main4{
+            position: absolute;
+            top: 550px;
+            left: 25vw;
+            width: 50vw;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+    }
+    .main5{
+        position: absolute;
+        right:40px;
+        top:50px;
+        font-size:large;
+
+    }
+    #input{
+        width:420px;
+        height:40px;
+        border-radius: 5px;
+        background-color:rgba(47, 46, 46, 0.5);
+        color: white;
+        border: 2px solid  silver;
+        padding-left:20px;
+        border-radius: 5px;
+
+    }
+    #btn{
+        height: 45px;
+        width: 180px;
+        background-color: red;
+        color:#ffffff;
+        border-radius: 5px;
+        font-size: large;
+    }
+    .main4 ::placeholder{
+        color: rgba(255,255,255, alpha);
+        padding-left:40px;
+        font-size: larger;
+    }
+    .main5 select{
+        width: 100px;
+        height: 30px;
+         border-radius: 5px;
+        background-color:rgba(47,46,46,0.5);
+        color: white;
+        border: 2px solid  silver;
+    }
+    .main5 option{
+        background-color: black;   
+    }
+    .main5 button{
+
+        height: 30px;
+        width: 100px;
+        background-color: red;
+        color:#ffffff;
+        border-radius: 5px;
+        font-size: large;
+    }
+    .main6 {
+        width: 100vw;
+        height: 100vh;
+        background-color: rgb(0, 0, 0);
+        position: relative;
+        padding-top: 220px;
+        text-align: center;
+    }
+    .main7 {
+        position: absolute;
+        background-color: rgba(226, 43, 67, 0.5);
+        text-align: center;
+        width: 60vw;
+        height: 100px;
+        left: 15vw;
+        color: white;
+        top: 100px;
+        border-radius: 13px;
+        border: white solid 2px;
+        
+    }
+     .netflix-img {
+        display: block;
+        margin: 40px auto 0 auto;
+        width: 300px;
+        border-radius: 10px;
+        box-shadow: 0 0 20px rgba(255, 0, 0, 0.7);
+    }
+    
+</style>
+</head>               
+</body>
+    <div class="main1">
+         <img src="https://xboxwire.thesourcemediaassets.com/sites/2/2023/05/Background-size1920x1080-4e1694a6-75aa-4c36-9d4d-7fb6a3102005-bc5318781aad7f5c8520.png" id="im" >
+        <div class="main2">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="" id="imq">
+         </div>
+          <div class="main3">
+            <h1>Unlimited movies</h1>
+            <h1> TV shows, and more</h1>
+            <h3>Starts at ₹149. Cancel at any time.</h3>
+            <p>Watch anywhere. Cancel anytime. Ready to watch? Enter your email to create or restart your membership.</p>
+        </div>
+        <div class="main4">
+            <table>
+                <tr>
+                    <td><input type="email" placeholder="Email address" id="input"></td>
+                    <td><button id="btn"><b>Get Started > </b></button></td>
+                </tr>
+            </table>
+      </div>
+      <div class="main5">
+        <table>
+            <tr>
+                    <td>
+                        <select name="select one" id="language">
+                        <option >English</option>
+                         <option>தமிழ்</option>
+                       <option>हिन्दी</option>
+                        <option>తెలుగు</option>
+                        </select>
+                    </td>
+                    <td> <button id="btn-2"><b>Sign in</b></button></td>
+            </tr>
+        </table>
+
+      </div>
+    </div> 
+    <div class="main6">
+        <div class="main7" id="hover">
+            <h1>Relax and unwind with the best entertainment this holiday.</h1>
+
+        </div>
+        <img class="netflix-img" src="https://dnm.nflximg.net/api/v6/2DuQlx0fM4wd1nzqm5BFBi6ILa8/AAAAQZPQ8sakl1WoK0Bi2Z5sarSvkM5qdRwP2wgO65NyqU5UXlfM0-VAyEMoo4zNS3fnTEWaj7zkWASw-TcCKLWl4-cV_-Kf-hdDSSoy0LMklRZbi52UUGGYYrofTNqPmanzUxEh5f294vwrVl8JIqr20qyKSjw.jpg?r=eda" alt="Netflix Preview">
+    </div>
+    </div>
+
+    </div>
+</body>
+</html>
